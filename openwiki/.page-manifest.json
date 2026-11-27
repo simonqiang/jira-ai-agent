@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/runtime.md": {
+      "gitHead": "95e6233e3780cb648397fc9e0386733e450bbc4f",
+      "sourceFingerprint": "sha256:2bae4f9a850da9b8719df895bcaa1a935de8502dc6a655303d2eedbd2e21c7b4",
+      "pageVersion": "sha256:3326b4a488340e5de49c81bfba09fd01f7372335f73d81d9f9c5148a85e7dcc1",
+      "completedBy": "copilot",
+      "completedRunId": "d416fdb6-24af-4df0-a36c-a33f3d24e638"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:8ab5ac65c441bccf8b33f8e2ca32dd5e0dd71feb01752101c05880df9c318359",
+      "completedBy": "copilot",
+      "completedRunId": "b060530b-cacb-49a9-8236-e5225b531d76",
+      "gitHead": "de58ef941e6c124d3f224616d0bed1c7c3cd2909",
+      "sourceFingerprint": "sha256:fdaf7785bed4ed96696fe1b3732e831a39a5b5dcb5bc9a51e930327651858a52"
+    },
+    "/openwiki/workflows/collection-and-reports.md": {
+      "gitHead": "95e6233e3780cb648397fc9e0386733e450bbc4f",
+      "sourceFingerprint": "sha256:2bae4f9a850da9b8719df895bcaa1a935de8502dc6a655303d2eedbd2e21c7b4",
+      "pageVersion": "sha256:30d54aa3818b7ec9458a0e39d5f237a3bb03f0dad6fa85e1e7b3482ee2898f07",
+      "completedBy": "copilot",
+      "completedRunId": "d416fdb6-24af-4df0-a36c-a33f3d24e638"
+    },
+    "/openwiki/workflows/related-ticket-search.md": {
+      "gitHead": "95e6233e3780cb648397fc9e0386733e450bbc4f",
+      "sourceFingerprint": "sha256:2bae4f9a850da9b8719df895bcaa1a935de8502dc6a655303d2eedbd2e21c7b4",
+      "pageVersion": "sha256:5f73b56a49c4006e6fb77c0df61066a264133db9e739b619a4af7e42246f8744",
+      "completedBy": "copilot",
+      "completedRunId": "d416fdb6-24af-4df0-a36c-a33f3d24e638"
+    },
+    "/openwiki/workflows/search-and-chat.md": {
+      "gitHead": "95e6233e3780cb648397fc9e0386733e450bbc4f",
+      "sourceFingerprint": "sha256:2bae4f9a850da9b8719df895bcaa1a935de8502dc6a655303d2eedbd2e21c7b4",
+      "pageVersion": "sha256:d40a50bc9889824b82d9a3ac0a3286877f28f85f13aac5b69e4fb195d1154236",
+      "completedBy": "copilot",
+      "completedRunId": "d416fdb6-24af-4df0-a36c-a33f3d24e638"
+    },
+    "/openwiki/workflows/ticket-drafts-and-updates.md": {
+      "gitHead": "95e6233e3780cb648397fc9e0386733e450bbc4f",
+      "sourceFingerprint": "sha256:2bae4f9a850da9b8719df895bcaa1a935de8502dc6a655303d2eedbd2e21c7b4",
+      "pageVersion": "sha256:84e7c7d9919cdada5101e3df0de0395ceda09a2770259d98bccaa34fa30feec8",
+      "completedBy": "copilot",
+      "completedRunId": "d416fdb6-24af-4df0-a36c-a33f3d24e638"
+    }
+  }
+}

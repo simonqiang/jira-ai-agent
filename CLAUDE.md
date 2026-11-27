@@ -18,3 +18,11 @@ python -m scrum_agent           # CLI probe; needs live Jira config
 - pytest: asyncio_mode=auto (async tests need no decorator), quiet by default.
 - Agent runtime is Google ADK (`google-adk`); chat/baseline/LLM code lives in `src/scrum_agent/agent/`.
 - Tests must not hit live Jira — fake the tool layer (see `tests/agent_fakes.py`).
+
+<!-- OPENWIKI:START -->
+
+## OpenWiki
+
+@AGENTS.md
+
+<!-- OPENWIKI:END -->

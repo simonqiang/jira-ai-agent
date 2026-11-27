@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:30d54aa3818b7ec9458a0e39d5f237a3bb03f0dad6fa85e1e7b3482ee2898f07",
+  "claims": [
+    {
+      "id": "claim_49cf2d7e691d419095b3861a4d3e8d6f",
+      "statement": "The collector polls with a one-hour overlap and fetches each hinted issue and its full changelog before storing it.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/sync/collector.py#L141-L162",
+          "version": "repo-lines-v1:sha256:23782b7e47ab223d9cb4fc80218895b35a1367c4d239ecb890f1a013556f202a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkYjY4MzliZmEwODQzOGYyZTE0Y2I4MzI0NzFhMTVmN2ZiMDdjYzY3YzA5ODg4ZDNhNjYxNjRjMjYyZmUxMmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjZGQyYWY2ZGE1MzkxM2NmNmU0MjhlMTcxYjRkMzM5ODRmMGViODA3NTYxZTM3MjA3YWJmMjY5Yzg3YzJmYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVjMTY4OWM2NGQzZTQ3YzFlOTY5ZDQxM2Y5OTIyNTM5ZmI1ZTUzODA5YzNlZmMxYjM4MjRkMmEwNjE1NzdmYmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY1ODZkMWYwZjE4OGRjMDc0NDcwYmE0MGM1MGVhMzNmMGFmZDMzNGMwNWY0ZGY1NTRhZjMwZjgxMzZhNzg3ODUifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/sync/collector.py#L22-L27",
+          "version": "repo-lines-v1:sha256:53291b78697031a40d59f3e5e84e6ae8a504d124b3e82cdf06ba8c27fcf0ca7d:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWFhNTUzYTNhNTE4YjAwYmI3NDhlYjE3NzQ4NTZkN2MyMGU2MDJkMDIzZTM5MzVkMzM0NzE4OTc1MWRkOGJmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODMyZTM2YjFmMGExZDcyNDNmYzA2ZjYxMjQ3NzM3MjBhZjJiNTBkMDU3ODgyMzIxYmVlYWEyZGI5M2JjYTNlNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNThkMDE1MTk3N2RjMDkyODU2ZmI3YmQ1MGJjZDQzYjg3MmJmN2JkNWYxOWFkZmM0NjFhOWNjYTEwMzIwZTQ5NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2EzNzNiZWM3MGU4ZTU5YzNjNTMxNjNjZmE3NTc3NDdhMGRhMzVjYjExNGQ4OWVhZmNjNTAyMzNjMzdhNTc5NSJ9"
+        },
+        {
+          "resource": "repo://src/scrum_agent/sync/collector.py#L83-L128",
+          "version": "repo-lines-v1:sha256:6f22d29fb1fc85731d384aad9c37e0852327973c7c7059563333258bde9e1cf1:eyJzZWxlY3RlZExpbmVDb3VudCI6NDYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwMjI1NDkzMjFmNGZhNTk1NGI1ZjJjNzQzMTkwNmU5NjRlYTY4YmZhZGE1YzY5ZmIxOGFiY2JiNDhhOTZhNTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFhNDljMjE0OGRhOGRjMWMwYjUxNGMwZmY0NTI0ZmIyMGY3MWVlM2U5ODlkNTM4ZTRjY2UwMmE0ZjZiNzE1NjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNjZWQxMTM1NTkwZTUwNjI2NDliMzYwZTYxYmFhNzQ1NmZhZjZiNmE5ZDlkZWU1ODVmZDliNTY5MmU3ZmQ4OTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk1ZDJlM2VkMGI1M2ViMTNlNGE3MTFhYTFmMWU5NGNiMjZhMTIxZDVjYjAwOTJmZjNmZmQ5YmRmNGNhOWIxZDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2742648bd29840798b09b39ce1302479",
+      "statement": "Collection tombstones inaccessible issues, aborts on other failures, advances the checkpoint only on success, and bounds rate-limit retries.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/sync/collector.py#L164-L175",
+          "version": "repo-lines-v1:sha256:79b3d33e95371d167f6a14806111128f4597f5bea947c689ae68a41a4223a460:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZlOTkxMTkyY2VlZTEwYmNhZDFjMjZkNjhmM2ZhNWEyMzA1NTU0Y2I2OTQzN2EwNjhiMjY0NjhhYzdjMDRiMTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM1M2Y1OGU5YzY3YWIyOWIwNmRmZGRjYjYyYWIyM2U1ZDlkZjM0NmIwODM5MzMzMzg1Y2UzMjViYjRlYjU4OGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiY2RkZjE3ZDNmNmYzZDFlZmRiZjc0MjYxMDQ2ODAzM2Q1YTg5NDYyNTZkZDM1NmYxMGIxZTE1ZmQzNTdjZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/sync/collector.py#L52-L80",
+          "version": "repo-lines-v1:sha256:e5390dc0f9721569bec82ef8ea37b0423c4d0405ce63c168dcbde1d7efdc61ca:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlNmJmNjZhZTM5M2U3YzE3OGI0MjFlMDAyZDU0MGM4NzM0ZmNmNGE1ZjZmZTI2ODg4MzE0ZTc1YmYzNDA1ZjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiMGQ2MDgzYTE0ZDdjOWExZTNjMTY2Y2Y5Yjk5MzZiYjVmNDA4NzkwNjg4MDE1ODQ1OGY1MDNkMTk3ODVmMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxZjA5NTc1OWRkMGQzYmM1MjhkOTFlMDRkZDdiMjU2OWJkNzAyOGUxZTA5NWNiZWZmODg3MjI0MTY5MDU1Y2QifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/sync/collector.py#L95-L109",
+          "version": "repo-lines-v1:sha256:c33961f4f1f0f5d1aa58d48b076b7f6629663c974ba28f24f370dd8081a99fda:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5OGZkOGJlMzc5YzZlNjc1NmFkYmU4YjdlYWEyMTcwZGIxOWIwMmVmZDQ5MTgxNDcxMDFkNDIwYzcwOTkxMzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmNDIxYTk5YzliMDNiYTZlZWNiYjU1YjJhOWQ5ZjEyNGE1Y2M2MDQ5YWZmYTRiZmE5NzViZGRiMmRkY2JkM2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNhYzdiNzZmNDhkY2QxNzY5ZDJjNzg0ZmUxMTgxYmQxNGRlNDRmMDJlZjNkYzFkZWI1MzBjYzA2MzhlYmE3MTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3MzIzNDI1ZmE4MTQ2NTIxMGVmNWIwYTY5NjhjYWFiMTA4NjNjYjk0ODIwYTA5NjUwOTQyYmIyM2FjZTc0NDAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_faf8e5928753467b8f80d334b68d85fc",
+      "statement": "Report requests reuse a durable job keyed by board, sprint, and cutoff hour; the worker stores report errors on the job.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/reports/jobs.py#L28-L32",
+          "version": "repo-lines-v1:sha256:f383ea53163b129d7162dad6b580eb07c4b1fc7ee411b1d36bbcd4f81c0d8ad0:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2E3MDU2MzgyMzRhNTU1ZTczNWQ3Y2I4YWFmMzdmNWY2MjY3YzdkN2M1MWU1ODNlODBlYWE3MGZiMGExZjU0MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWQxNjQ0OTNmZDUzNmExYjFjZWM5ZTEwZjcwZDA2NjAxY2VmOGIxNGQ4YjY3ZGY0YTk1MjE4NDhkMzUyNGMzYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDVlYTA1NGE5ZGM0MjViZWRkOWJkOThhYTY1ZDczYjEzMTkzYWQ4MGFmMWZiZjJlOGM4OTk2MDRkNzdmYTc5YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2RkYWI5MWRmZDFmMmQ3NjJjZGRjMDcxOGVmYjQxZTdlYTMxZWU3NjkyN2E3Nzg0ODM2NWFlN2M1NDE2ODQwMiJ9"
+        },
+        {
+          "resource": "repo://src/scrum_agent/reports/jobs.py#L93-L135",
+          "version": "repo-lines-v1:sha256:9fd35b598948e2b8f1da427eca2c0bd7d9c569b0d59e7733355f5bf1323e8aeb:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1ZTYxODE3MTcwZjc3NTA2ZjM1NmI4ODFhYmYxZjlhNzcyZGU1YjIwYWUyYTNhYjg1YzQ1MmY5NmZhYzcxYWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlN2JjZDM2ZWY1M2I0NDUyM2U2NWU5OGQxOTQ0OTkzZTBmZjE3NDZmNTUzNmMxYTUxMTc0NmYzZTAxZTc1NmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNkNDg5OTU4N2FiNGE3MzIxYmExMDM0ZDc1NDYwMmIwOGYxNjMwY2NiZjFjYjhlYjNmOWZiMDcxOWI0OTMwZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkNmNlZTU4YzEzYmRmNzYzMjE4NGRhNDA0M2VmMTc3ZGU1NTgzNmE1YjkyNzdiNGE3N2VlOWIxOTczYmQxMDUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9fac024d6b124eaa95c8d7c5eb2ba708",
+      "statement": "Current report details and totals exclude snapshots not returned by the scoped live Jira search.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/reports/jobs.py#L138-L165",
+          "version": "repo-lines-v1:sha256:bc2831aad7cd452f284e0d004b0ced7409f045d4a8f0e767a35f2fe6ce594bd8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkYTY5MzNjYTNkMTdmYmE2OGMxNTgxYTBjMWJlZDZjMjFkYzBhMDMyYmU4MDg5YmMyMDJhNDQ5NDdkYWZlODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5Yjc3ODM3YzBhY2VhMTM0MWVlMmFmNzIzNTczNzRjNmQ5NGE5Mjc1MDkxZDVhNmEwMjBhZjg3Nzc3MDA1YWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYzZDg5NmI5ZWE0ZDliMjIzZWRlYzdiNTAwYWMwZDk1ZWE3OThiNTI3YzliNjljZDc0ZDQxNDY3ZTcwYjc2ZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2NWFiNDI1YTYxODY3ZDcxOTc1NjM0ZjcyNDYyYTE3MmJkN2U5Nzc3MmM3OTcwYWI3MTFlZWU3NGIxY2FjY2MifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/reports/metrics.py#L69-L93",
+          "version": "repo-lines-v1:sha256:6fbb4961a2baf9c64e70280956a0540fde84ea058bf6b78af7369274219655e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1OTYxNzhiMDExYzEzNGQwY2YyNDhjYWExNzA2ZTkyZGRlYWQ4NWQ1ZmU1OTIxNTk1ZTQxZDMwOTI0YTUwNDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3YzZmMjA3MjVhMTYzOTM3YWVlYjZmNzBmYmFhMTI4ZGEyOTljNDU0MGNhYmUzM2ExYjJkYzM5MTQyMjIzMjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMwNTM5OWU2MDMzZDc0ODFlMjY2ZmI2ZWFkYjE2MjVjZTAxOTU3MzMyMGEzZGI5MTdkMzNhZjRiYjgzOGRlZGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVmNTI2NzVjYTFiOTk2NjM2ZmViNTJjNTdhOGU2ZTFiZmRjOTJlYTA4NmIwNTY4NTgwMjBhMGZlMWI3NjZkNTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a7a2445d86e24cb198d6e8b124a3b10f",
+      "statement": "Closed-sprint historical reconstruction receives all live snapshot rows rather than the accessible-key-filtered rows used by current report details.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/reports/history.py#L71-L115",
+          "version": "repo-lines-v1:sha256:3e6dc63d058ab0734fa358cf64d11bc9188358b8ac20e68374c99ee92b445f9a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyM2U5YWU5MWUzNmY4YzQ4NTkwYWYzZDI4NGQ0MDY2ZTBjNzRmMjQ4NTUzYzA4ZTZhZmI2ZGRmZDE3NjkwZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkZTgxODc5MTY1M2YxN2U2M2ZhZjNiN2Y5YWY4NDNmM2EyYzg3ZjkxY2E5OGE1YTViOTcwYzRkMzA3YWFjNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5ZWUxOTMyODRlODJmYjc2YWY0ZjRmNTgzZTQzZjA1MDdiNWYxMzJiMTY0ZTZkMzUyM2JhZmI5NGMwYzdiMWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcwY2EwZWM3Y2E1ODg0NDdhYzFmYjE2ZDc1OTkwYjNjYTJjMDNhYTUzNGY2ODUzODk3ZTkxODA0YTg5ODU3NTcifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/reports/jobs.py#L151-L179",
+          "version": "repo-lines-v1:sha256:099a672a99063357e79eab4bd9c9d223553f759cd9bb368aa1ad4e789554488f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4MTA3NjcwOTQ3MjA3Y2ZmYmU2N2EwNjliNjNhMTExOTA4YWM0NDFiOTNjZDhjMmIyNWQ1ZmNiOGQ3NDQ1YzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4NTU0NzZiZjZmOGUwYWVjZGIyMTMwM2M1MzdjNDdkODY2MjM3OWE5MTg1MzUwMjI5ZjRlNTA1OTk3NzBiNTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI0MjRhZmE0ZjcyNTc4OTNkZjc4YzViMzE1NWViZGRlOTNhOGQzOWRjYmE4MzIwOWJiMWRmYzc4NDdiZWE2NDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM1ZTVmZmNjZmY0ZWJmYTMxZWQ4MGU4YjI1ZjI2MDlkMjUzNGVmOTQyYjJhNzkwMzdhOGQ4NjY4ZDljMmExNmUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9a8a7be62c2f4d16be183bab3b2b3ad4",
+      "statement": "Historical results report missing sprint boundaries as unavailable and treat ambiguous changelog ordering as provisional.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/reports/history.py#L121-L137",
+          "version": "repo-lines-v1:sha256:4e1ef881e88d13adaf1c49ae3854f0d0b091162d9a1dff1f0803d1b77d4e9003:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmZmQ5NDlhMGViN2IyNjk5NjI3ODYzZjJlYmU5OTA3MmVhNTAzN2MxNzc4ODg2YzE4MDcyODI0OWRiMTEzMzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYjkzY2NmMDc5Njc3ZjgxMjBkYWU3NDBhOGQ5NGNmNTM5ODE3YWRjMjA4N2I1MjI5ODdiNTY0YWY0YjYwMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ0NmZkYTFiMjgzNjM0M2ZjYWY3YmJhOTA5MzRiZjViNWE0ZTgwY2ZjZmY0N2ZjNDRmYzUxZmQwMWFlOGRmOGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI4NmE0OWM1Y2FiYmRhMzU4ZTYyNWI3ODU2ZmI0ZDk1MDE3YmY4OWQ0OWRjMjczZWU4YTQzNWFlNjI1ZDI5MTMifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/reports/history.py#L71-L98",
+          "version": "repo-lines-v1:sha256:2ee93d4704358de20df9e45f5a78f975743c06970d243b928d427fbef49d2da8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyM2U5YWU5MWUzNmY4YzQ4NTkwYWYzZDI4NGQ0MDY2ZTBjNzRmMjQ4NTUzYzA4ZTZhZmI2ZGRmZDE3NjkwZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzMDk0NjVkMDBkMjY5YTBmNzZjMTVjMGZmMDVjNzVlNzBjMTFkMWY0NWMwM2Q0OWFlNjY1ZTU3MjFiMDc3ZjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI5ZWUxOTMyODRlODJmYjc2YWY0ZjRmNTgzZTQzZjA1MDdiNWYxMzJiMTY0ZTZkMzUyM2JhZmI5NGMwYzdiMWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzNzk1Y2VjN2VhYjI0Y2UwMzk4MGRiNGVlYzUzNDJlNmY5NTA0NDMyYTlkM2ZkMDk3MmQ1MmNjZGIxMzg3NTMifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-27T01:15:18.518Z"
+  }
+}

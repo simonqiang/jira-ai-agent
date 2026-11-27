@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d40a50bc9889824b82d9a3ac0a3286877f28f85f13aac5b69e4fb195d1154236",
+  "claims": [
+    {
+      "id": "claim_e88290c92c8249a8b097fdb1e52d762d",
+      "statement": "IssueFilters validates and quotes input and requires at least one filter; JiraClient wraps searches in a project predicate and checks returned issue keys.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/jira/client.py#L436-L471",
+          "version": "repo-lines-v1:sha256:6e03b74f6b339f5f8dd495adcec9d07ed300ba6b738a7fa5b0f8eb2f8b02dc05:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0OWUwMmRlYzAxNGM5NjBlNzNhMmY4MjlhYTRjMWE5ODNiODg4N2Y0MTZhYjY2MzAwZjVjZDQzNzNmZDBiZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIzOTVkZTA4ODRjY2Q5MjQwMWNlNjU4MTdjZDE3NGFhOWVjYWMyN2Y0YjBiYjNhYTU3NjdmNGUyMGRlY2FkYzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVkNWY0ZWYxMzdlNTM0ODkwYjAzZjJhMjcyYzk2Y2Q3ZDFmZGVmNzQ4NjY4YjU1MzY2MmY3NTkxZjFmZmI2YjkifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/jira/client.py#L474-L514",
+          "version": "repo-lines-v1:sha256:b7d79b5c9946aabce0926c4f34db5f1553cab1a0c7115627870b3fe8e3f07c5c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiYjM1OGJiNjlhZDk5ZDcwMjQzNzkzODJkZDlmOTU4OTFiNTAzZTlhZGQwNTlkYmYzZjFjNDVjODMyNDM4MTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiZmM4ZDg1ZjY0ZmJlMmIwN2U2OTcxNDRlMmI4OTg3OWE0ODI5NDk0N2U1ZmMzYjg3NTk2N2U1M2Q3YTdhZGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM3Y2E2Mjk0NDU3NjdiMTZjNDhkZDc5ZWQzMjlhMzBhNzVkNDZjZmVkZDg3MDE2MmIwMmFiZTkyM2VmNTQ4MmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUyZDEwMmFkNWExMjMwYWNiNzVjM2Q1NjcyM2M5M2JhZjQ2OWQwYjVkOGI3YTUxOWNiOTNjM2M0MWU2MjZlMTkifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/search/filters.py#L16-L25",
+          "version": "repo-lines-v1:sha256:5b099a72d3554e05de47d44f0fdb3a5910b94a701ca7a58426de41ada0acb009:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5NmE2NmQ3NDhmMDg3NjExMWY5YjYzZjUwMDFiNDQ1YThhMmYyNTAwNzc0OGUzYWFlZGY5MDI4NDFmMjFiMTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5NzlkNTJjZTZiNjAyNTNiMGJmZGQzNDY1ZDE4OWRmYTkyZDc5NWVlYjc1N2YwYTk3OTAwNTM2ZTc3NDM4NWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2OWRjOWU0NmZiMzA2ZWQ1NTE1NThlNDcxZDFkZmQ5YjU2NTMwYjY4MzgxYTg5ZTQ0YWZkMjFmNGNmMmQ1NTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE2YmZmOWZjZjhkNjE4NDdmNTJhNzc1N2EwMmRmZTdlNDk0ZmI5YTYxZmQ5NGYxOTdjZWFkMmI0Nzc4ZDYwYTcifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/search/filters.py#L32-L91",
+          "version": "repo-lines-v1:sha256:b45550cd3083723ca46fc2e20e7a73b8334bd04d6a231dfa72e0c1d9869c4cfd:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjM2YyMWYzYmQzMDZmZTYyN2FiNDM4YWE2ZTgxOGQ2NGE3ZWU1YWRiNWNlNGQzODQzZDNmNGU4Mjk1ZDMxNWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzYjkxMjliMWJkZTMwNzY5NmVlNDlkNzZiNzVlYTRkYjZjNDNmNmJmOTJiNjRmODg0NWJhYmZlMGIyNGFkYWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ2MDJkYTc4YWQ4OGU0Yzg2ZDAwNmJjOWYyZWIwYjcyMGMxOWZmZjJjNTBkOWU4ZGQwYzM1YjJkZjNiYmY2MmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiZmM3MDg3ZjRjMzUwOGQ3MGIwYTljNWI2OWQ5Y2JmYjU1MGE1NGJhNTgyMTI2MjM2ZjlhZWZlNTEwMDAxZjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8cc8601caa9c450c8d2bc8737b5cbe7a",
+      "statement": "Sprint references resolve by ID, exact name, or unique substring; ambiguous references raise an error with candidates.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/search/service.py#L53-L97",
+          "version": "repo-lines-v1:sha256:1b4d78d55f92b368e449960bce90ba0a7118e7f0367949154f5ecafb46ab969d:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmNzNmOGRmNDQ2ZjlhNzBlMjcxODQ4MzI5MDMyMDdiNDc4ZWZlNWQ4YzFkMTUzMzVhZmZmYTMxMTg1ODk5MDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzNDcyMmJiODA3YzhkYThlNDViN2Y5OTc5NGUyY2M0NTQ2ZTc2YWNhNmRkNjRiMWEyYzcwYmEyNWNlZmUyZGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2ZWFhMjg3YmRjMjNmNTA1YzEwYWFjOGMzMDFjZmFlYTdlMGE2MjA1NzdkNGVkMjQ1Nzc4NTAwZGM1MzEzZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk3YjVmMzc2YzA2YWUzZWExODEwZDU2OGNiZGM3ZjUyNzBmYjBhYjZhYTZmMGFjYzk0NDQ4ZTk5OGUwOGFhMmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bb865f68e238417ba200f2d64518e9e3",
+      "statement": "Partial status, type and assignee names use metadata expansion, and failed optional metadata lookups retain the original filters.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/search/service.py#L101-L154",
+          "version": "repo-lines-v1:sha256:f40b0ae6d643e6016b7db16d2018d616fffcb3644f7a7d5737c1b206b4201b06:eyJzZWxlY3RlZExpbmVDb3VudCI6NTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmMWUzNDUwMjI1NjZmM2UxNzE3YzJhZmMzZThkYTI5OWQyMzhhMmIzNjU0NWM0OWYwZTEzNzhmZmY1ZWZlZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNjODcyYzgzMmZhZjQ1N2UwMGVjODYyODZkOWI2OTU3OWZiMDc5ZWU0N2I3ZmU2Mjg0ZTNjNTI2YjA2OTRjYTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3YjVmMzc2YzA2YWUzZWExODEwZDU2OGNiZGM3ZjUyNzBmYjBhYjZhYTZmMGFjYzk0NDQ4ZTk5OGUwOGFhMmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkZGJmNTkyYTI4MTBiM2IzZTMyMDc5MjBiM2NhMTYxNDkxNWJiMGM1ZTg5NjE3ZTRjMTUzNGExMjRjZGQ1OTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_652a61564dac4bc99a61474aa1af9b70",
+      "statement": "ChatService gathers source references from tool responses, tracks usage, and returns a notice after the in-process turn limit.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/agent/chat.py#L184-L189",
+          "version": "repo-lines-v1:sha256:1482104af7dd046cef31d0ab2d9b5293a836bbf5711672d5037171302a8a9219:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDVlMjA4NTY1ZTUxNzAzZTM2NWVjZTIyMDAwMWIwODVlYzZmZDVhMmFmOTVjZGUxNWY5YzI0YWM0OTg4MTIwZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjkzY2NmNDU4MWZlMWNlMzU4ZGM1OTIxYjNjMzE5OWU4YzhmNGMxYzk4ZWUzOTExNzRmNjdiMTc2MjJmNWYwZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2ViNGMyY2I4Y2RmYWI2MmJiMGRiOWVmZTJmZDQ3ZmY1YmNjZjZmYmM3NmNkMDdkMGFmY2JmMGM5ODZkMzY0ZCJ9"
+        },
+        {
+          "resource": "repo://src/scrum_agent/agent/chat.py#L235-L252",
+          "version": "repo-lines-v1:sha256:488a4d388423d6742620b5b1b38665d156dcecabd6097a149f73ef378f1ea035:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiMTcyODdmN2EzMjZkNWQ5ZTI5MDZhYThhMzI4ZWU3OGViNzA1NTgwMjM4M2U3N2NjOTRmMjk2Yzc1ZWMxZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiZGZmMTcwODc1YTQ1ZWQ5NjlmOGM5YjE5MGZkNzIzMTJiOGZjODA0M2I2YTA2MTU3NWU1NzJiMjYxNWUyYTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhhMDE0MTZhNmM4MTViNzkyZDZkM2QxMDZhYzliNGM5NTcwMzI0MzJhYzlhNzgzMTk4MGU0YTliZDJkYWI0NTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiM2MwYWNhZDQ0NWU5ZGRjMzVhNDZjNjMwYjZkMDI3ZDRjNjlmM2RhOTc2YjU4NDJhYTU3YTliZTk4MzJkZDEifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/agent/chat.py#L263-L305",
+          "version": "repo-lines-v1:sha256:13a8d6f5de8485dddb7da46b2790ee1ebde78db9e38ca897c11018fd79963256:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyN2Y5MTFiOWRjZjQ5MzAwY2JlYjA2ODExNzc3MTM1OTc1Y2ZkNzFjYzEzYjY5OGNkNzZhMGZlMzEzYjhiYTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjcxYjU4NWY4ZGUyODRkZmExMDAzODRiMDI0YmEzN2FiYTVlYjQ0ZTJiNjJkMGEyYTRhYzhmODFkZWRkZDg0NGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNmYjM4ODU0MjlkNTc0NzgzOWQ3NjA4ODBmMzU2M2JjMzRiMzE4MWNmMDcyNGVlMTMzZjExNTg0YzUxMGVlODEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_411a9def23c045a38d67bda817bce82e",
+      "statement": "A configured update service allows the agent to propose an update but the agent has no tool to execute it.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/agent/tools.py#L94-L106",
+          "version": "repo-lines-v1:sha256:de7c9a7bc82258a5368041f89f51fbdb883b2ab7c19121692a72aa581fb75940:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyOGMyZmVlZjVkMjI1YzgyM2M5YjZiYjllYzlmNzNmYmQyMDJlNzM3MWY4OTRhOTk2NjI2ZDAzMmVlOGUzYWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmM2RjNGMyZDY0Zjc1MTE5MDIyOTYwMjEwZGYzYjViMjNhMGQ3NGI0NGMwMTZlNzI4ODUzM2U5Y2Q5ZGJmNWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiMTg0NGZhZDI3Nzc4N2MzZjhkZjViMzQxZWNmNzIyM2Y1NTQ5Yzg0ZjI3MmUxOTdjYjE0MTI2ZjAyYzc3NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdjNDZkNWJkYzU3N2U2ZTQ2ZmVmNzM4NzZiMGZlOTQ4NGNiYTJjZjVjNWUyNDMxMjNhNzI5OWUxN2QzYzYxZjQifQ"
+        },
+        {
+          "resource": "repo://tests/test_agent_tools.py#L690-L715",
+          "version": "repo-lines-v1:sha256:f3bec886b50e6bd9945d38d0336435918619f6c33c820810efccec7baa5e4d2c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhZGE5MDY4ZDAyN2M2ZWNjMjMxY2U1NzY5MDBmZWIwYzhjMTY5OTk0MDM4OTJjZjVmNzc1MzBjNDk3ZmQ0ODAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkMjA4YWM1ODIxM2UwZjhiODliZTAwZDUwZTRjZmM4MDQyNzI3ZDY1NTZiNGUxZTM2NGZlOWZmNTUxNjViMjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2NTJkOWRiYzE4NWZjY2YwMDhjODYwMjY1MjY3YmEzNzM0OGY2OTczNmZmZDg0NDI0NTRmNmI5MWMxNDY1YWIifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-27T01:15:18.518Z"
+  }
+}

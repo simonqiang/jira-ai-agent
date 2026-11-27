@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:5f73b56a49c4006e6fb77c0df61066a264133db9e739b619a4af7e42246f8744",
+  "claims": [
+    {
+      "id": "claim_cbf00a017d3a4d5f9ca66a091ee38238",
+      "statement": "Reindex chunks live snapshots, skips unchanged issue revisions for the same embedding model, and prunes orphaned chunks.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/retrieval/chunking.py#L33-L46",
+          "version": "repo-lines-v1:sha256:240da5a2371577251c508804bb0b8e27e8cf41f033e4866db04a57015c47ede6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5MmMwMWVjNjhhMzQ5NTkyNGRiNWZhOGJiY2Y4YWJjYmQzZjMzMjA3N2E3NTE4ZmFkNGI3NTJkNWE3ZDhhMDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVmMTZiMzhkYjAyNDFhOWMxODAwYzBjOGQ2YWIzMWE5M2RjOTM4MmQ5OTI0NjNiMWUyODkwZWI3ZDk3YjMzMDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxNWFiZGE0ZDQ5OTc3ZjI4NjM0NjEwODc0Zjg5ZTUwOTJjMGJhYjQ2ZTNiZTA3ZGIzYjJkMjU4YzU5MGI1YmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllMjRiOTRiZjZkZDI0NGQ4NmM2MzVlYmVlNjk4NmY2MDc5MGVlMWQ4ZDViMGMzMjI0MjA5M2ZiZmQzMDFlZjMifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/retrieval/service.py#L77-L126",
+          "version": "repo-lines-v1:sha256:5b9a3cea30291462ceac5c741f2caaa6d00c766ef20665e697231308b463ee9b:eyJzZWxlY3RlZExpbmVDb3VudCI6NTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEyYzkzMzhhOTVjNDI0NGE1ZDY4NWI4OTQ5Yzk1ODQyODc4MmI2OGI4YjRhNzM3OGYyY2FiOThmN2Q0NTE4YTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYyOTk4NzRkNmZiMTk1NmMwZjFjYzM0MTBiY2JhOGZhZmRhNGM1MzQzZGVmZTk0ODA5OTkzZmM0MWQyOWU2ODUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0MWI5YzM1MDJjYmVlMzRiODE0Yzc1MjA1N2FmNzVkN2UwNTg1YTc4MDVjYzA4OGQyMzg5ZDkwODQxN2U2MzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7cb2a31324ec409c818ecdd4af622444",
+      "statement": "Related-ticket search combines vector and full-text results and discards candidates below the similarity threshold.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/retrieval/service.py#L130-L151",
+          "version": "repo-lines-v1:sha256:c2bdaad2de0c863bbbf9bb73cedf815b5f3e290dee46cb3cc4592c63440f6c07:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MTliY2VkYjVmOWQ1YThlMTUzZjEzZjJjMmEzNzE1ODFlMmFkOTNiZWI4YWE5NGMyZmMzN2M2M2QwNDIzYjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiZDFlZWY5YmNjMjExMTE0ZGU5MTU0ZmQxNzFhZmZhNzZhNTYyYTYwNDE5ZjM1YTljZjczY2U3OTI1MDk5MDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0MWI5YzM1MDJjYmVlMzRiODE0Yzc1MjA1N2FmNzVkN2UwNTg1YTc4MDVjYzA4OGQyMzg5ZDkwODQxN2U2MzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzMzVkNTU4N2NjNTBjZWIxZjY3NTc2NTk3OWMzYzlhMzU1NTQwNTkzNGUwY2NhZGRmYWVmZjU5YmI0MWQ4YTQifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/storage/repository.py#L330-L407",
+          "version": "repo-lines-v1:sha256:f9a98deca344ff14d3a2a3fe33fcb9cc56e70240aaa75f103375ae6013cf083d:eyJzZWxlY3RlZExpbmVDb3VudCI6NzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3NWUzNGY3NzBlZWI0OTBmY2E2MmZhNWZhMzhhMmZiMjdmNzhiZjVlMmI4NWIxNTk3MDUxMTZjMDZiYzIyODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlYzNmZmY1NjUyMTAxZjg1ZjQ2OTA0NThjM2MwZDM1MWY2ZjcxZGI5N2U5MTNhZjBjNTM2NmE1NmRjNmI3N2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQwOTg1YzY3NDgzYWNiYTYzMTUzYmIwODI4OTAzYzYzMzdkN2ZlNzEyMWI1M2JkMGZkZjg1NDI5MDAwYWQyYmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY5ZDgzODczMTdmMTdiOTU4ZWQ3YjlmYmMxOTRkNDQzNjcwNGUyYjBmMjNmYWZjZmEzMTc2OTU2NDdmODJkMGYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9e53e672894b47e792984c58b3d8010e",
+      "statement": "Search revalidates candidates against live scoped Jira results; stale or missing sources are excluded and their chunks deleted.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/jira/client.py#L436-L448",
+          "version": "repo-lines-v1:sha256:37b6829351eb2f0247573e8b425924fa8c57b76c8c663e83453a32dd88088e4f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0OWUwMmRlYzAxNGM5NjBlNzNhMmY4MjlhYTRjMWE5ODNiODg4N2Y0MTZhYjY2MzAwZjVjZDQzNzNmZDBiZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkNzk2NzA2YzFiZWQ0NTA1MjgxODEyOGI3NWY3ZTNmOGY0NGJiOTlhY2M4YTFjYTM5YTBhZGViNTViYjRhOWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIzOTVkZTA4ODRjY2Q5MjQwMWNlNjU4MTdjZDE3NGFhOWVjYWMyN2Y0YjBiYjNhYTU3NjdmNGUyMGRlY2FkYzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU4YTg3ZDg4N2ZhM2Y1MWZmOTE1NzUyZTk2ODEwMzUyN2M5ZmQ3OWM3NWZjMmJlZGE2MDIyNmZmZWY5OWU4YTAifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/retrieval/service.py#L152-L187",
+          "version": "repo-lines-v1:sha256:52b12250ed2fb4a0027321ae6b24d0e548ead591e91b3865b0ba68e247a1c110:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3ZDZkMmEwZGNhZWU2NTcyYjRjNjU3NTA5ZGM5MzQ1M2VmOGIxMzk4YTJlNzNlZTNmMmYxYzhhNmVmMWVmZTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5MDlhNTNhNjE4ZDAyOGUxZDMwMDBjMGE3YWJjZWVjYmU1ZmIzN2Y0ZTUxMWVmZTQ2NjQzZmFkNmU2Njg3MmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZmMTNmMTg0NzRmYjJjN2NhZDM5MWI2ZGNhMzk5ODAyMDAzYTA1ZGU1YWY5YmFlYTgxOTc4MjZlM2ZmYjEwMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_739a569e6a1444a189a5d2ff4f98710f",
+      "statement": "Draft suggestions are attached separately from the rendered draft and can be disabled without disabling drafting.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/agent/tools.py#L274-L298",
+          "version": "repo-lines-v1:sha256:ad8210cca7dfd53f5182bdbcd04a229f0fb1778d355b3fef95f37a62def7ef59:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0Mzc0NjUzZmY0MDhkNzBkMDA5NzNkODY3ZWRiYTAxYTVhNzEzNDFjZmJkMzM2ZTRhZDljMjBjZGNkYzkyNWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0ZDlkNDRjMjMwMWQ4MzQwOWI2NGRhMjU1MTU5NzdiNjc1OTAwMGE4YTQ2ZTg5M2YzYzA4M2E3NTRlZmQ0NTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4MjhjNzM5Yzg4NzgwMjFjODVlMmExNjY5MjkxNmNkOGE4MWQwYzkxMmIyODNhZmFjNDk2YzA2NjZiYzlkYTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjExZmRiNGNhYTRlMWM3MjgyMzlmZjkxNjBjZGVmZmZiNjVhYTA1OWIwYzUzZTQzYjg4MjZmZDM2ZGUyNTAwM2IifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/agent/tools.py#L79-L90",
+          "version": "repo-lines-v1:sha256:ab2e0a827b3d17b4c0c37e938ca785d5e4bee7dd89163109ed8b4221b5f10ba4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhZDY5OGMwMTM5ZjRmODViMTY5YTIwNTkxOGIzNDZlYmQ3ZWNjYWMzMmMxZTNhNWI4MTI3OTRkMDdhNjJjYTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4ZTkzZjZkOGEwNjkyNDU4NWUwN2ZiOTcxMmVhYmZlMTRjZmNmZWRkYWYzYWZiNjBiNjg2ZTVkZmNlNmYxMzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ2ZTE0ZTNiOWU3YWZiMGRjM2FlYmU3YWJiZDFmNDA5ZDMzNzI1NGZhZjE4YjFiNGE4NDZmMDM2OWY2MGY2NTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNiMTg0NGZhZDI3Nzc4N2MzZjhkZjViMzQxZWNmNzIyM2Y1NTQ5Yzg0ZjI3MmUxOTdjYjE0MTI2ZjAyYzc3NjgifQ"
+        },
+        {
+          "resource": "repo://tests/test_eval_week11.py#L341-L360",
+          "version": "repo-lines-v1:sha256:d3b656a1654af14cf2fa85091953f1e108b62e448ccf2a1e201e34f333c6380f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1ZGI5MGNlN2ZjNDI0NzlkMjY4NWVmM2Q1NTVhN2IwMDUyZjk5MzMyZTZlYTQ0NDJmZjllMmNmYTM0ZTIwNGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0MjMyNDc1YmMwNWU4MGE2N2EwMTUwNWJkNTU1MTNjNDEyY2U3YWQ1NmQyZDc2YTJkZDU4MmM5M2Q1MzI4ZWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5MmFhYTZiNDZlMjEwMDNmNzIwZDMxNjZmMGExZGY1NTY3OTYwMWYzZTNjMWE1NDMzNWJmYTQ5NzkwNGViNTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRlY2FjYTM0NjE4OTA2ZmU1ZTI1ODlhNmRkYjE3YWMyMGJkYzE2YWE5Mzg0MmU2YWI1ZjkxYjA4N2VlMjJhYzgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a077beeec310456eb95553868dd67f61",
+      "statement": "Duplicate keys are derived from Jira issue links rather than similarity alone.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/retrieval/service.py#L161-L176",
+          "version": "repo-lines-v1:sha256:fb1afa7191a2a0591c07632fef169256334bf6b2debf215a35cc708091b575a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2NmVkMzI2MjgwNjMzYzc3MDRiNGNjOTYxMjg5ZDc2OTZiZGE2YjExZDhkYWViYWVhY2IyMzczMDAwZDU4ZWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQwMDEwNWUwYTY4NTIxYzNkMzMyNjE1MzkwZTg1OWUzOWNmMjQxMjc0YTdkNzgxZDE5NmEzYWRhMDdiMTBmZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFhY2Y0NGVkMWZiZmVjM2NiNzRmNWI2OTZjNjJkOWM5NDRmOWUyMzk3ODhjMjdlYjY4NjkyOTYxYTNhYWUwMTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU5NDY0ZDI4YmMyNGI5NGIwMmZjOWJmZjJiNmNiMzQwYzc3Zjk4MDQyN2E5YzAxMjkyMDQ1MzI4ZjAxODg2NDUifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/retrieval/service.py#L30-L40",
+          "version": "repo-lines-v1:sha256:7dde6daeb180e82c7498a4b7394f4ffe88919dedbae02fbb637cd746cf08563d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4NDRkYzNlY2U5MDZmY2EzZjA4YzI1MGViMDBhNDVjYjg1ZWYyMjcyMGFmZTAyNzI5ODkzMWNjN2FhM2ZkN2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhNjk0OWY3ZjFkNWYyZWJmYmM0NTQzMWJiMGQ0NzU0NGIyNzc3OGJkYWM1ZjJlYmE5MWM2MDRlNmM2OTU5MGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlYjlkYmU1NTVhNmQ5NzdhZDkxZDI0Zjk2MTRiYjk3YmMzZTYzM2YzYmFhMmVmMGFkYzQ3YmJiMjRmMDg4MTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-27T01:15:18.518Z"
+  }
+}

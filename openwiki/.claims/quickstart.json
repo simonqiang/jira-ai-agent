@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:8ab5ac65c441bccf8b33f8e2ca32dd5e0dd71feb01752101c05880df9c318359",
+  "claims": [
+    {
+      "id": "claim_2814b67a603349bcaa2007387b09076c",
+      "statement": "The local pilot searches Jira, prepares ticket drafts and reviewed changes, and builds sprint reports from collected data.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/app.py#L27-L137",
+          "version": "repo-lines-v1:sha256:ca1512b853f59cd18fec655c18edd1b8af0bc03014bb8b0cf2349b9ffeb9586a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTExLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJiNDQ0NTA5NzlmZGYwMWNmNThkMmNkYjRkYjEyZDU5ZDg0MDVkMDYzNmE1NmQ0Njk4ZGU0OWU3ZGE1YWMzMDIxIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiIxODQ5NjA5NGNhYzc1YjUxZWM4YjVlN2IxNjYwYjc3ODlhOWE1NjE5NzZlMGQyMGNkY2QzMjllMTk5YmQ5MDlmIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiJhOWJhZWZhMGM1ZDhmZTE0ZTIzMDNiYzc5OTkyM2EwZTNhMWRkZjE2ZmFkZTMwYTNlMjZhNDZlMGQ4YTc3YTM5IiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJjMDM3ODhjNzJmYzk4ZWIyNTljNTU0M2IwNmI5YjFjNGU3ZWE4ZTZjMTc0YTRjZWUwODI2ZjNhYmJiMDU4NDJiIn0"
+        },
+        {
+          "resource": "repo://src/scrum_agent/reports/jobs.py#L138-L165",
+          "version": "repo-lines-v1:sha256:bc2831aad7cd452f284e0d004b0ced7409f045d4a8f0e767a35f2fe6ce594bd8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkYTY5MzNjYTNkMTdmYmE2OGMxNTgxYTBjMWJlZDZjMjFkYzBhMDMyYmU4MDg5YmMyMDJhNDQ5NDdkYWZlODkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM5Yjc3ODM3YzBhY2VhMTM0MWVlMmFmNzIzNTczNzRjNmQ5NGE5Mjc1MDkxZDVhNmEwMjBhZjg3Nzc3MDA1YWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYzZDg5NmI5ZWE0ZDliMjIzZWRlYzdiNTAwYWMwZDk1ZWE3OThiNTI3YzliNjljZDc0ZDQxNDY3ZTcwYjc2ZTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2NWFiNDI1YTYxODY3ZDcxOTc1NjM0ZjcyNDYyYTE3MmJkN2U5Nzc3MmM3OTcwYWI3MTFlZWU3NGIxY2FjY2MifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/ticketing/updates.py#L152-L193",
+          "version": "repo-lines-v1:sha256:520574aec37189810a007cc50037accda88b97c8fe7b4679a6a334320914eba8:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJlMzAxZDlkNGM4YmVkOTJmNzkzZDc0NWY3YzZhYWM2M2MyMWFkM2M3NGRlNGRkZmIyMTI4MGYzM2I3YmViM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhN2I3Mjg4NDA1ZWQyZDVkMWM2OGU2N2ZiNGJiYzY5YzM4NDI1ZDdkZjE1YWY2NGM4MzFhN2NiZjljNjViYTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxODM2YmJhZDNmYTcxN2Q2MjIxODc1YzUwYWY1Y2JlNDE2MGQzMTNiZjcyNzdlZDYyZTE3MGY0MWY5NGI4NTYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e3f5001cdb0644ca854e358425bbc847",
+      "statement": "The project README documents setup, configuration, commands and tests; the pilot runbook documents operational readiness.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L30-L70",
+          "version": "repo-lines-v1:sha256:49d30ca03789a4e1e86a402fe04b1bf031444c6f74d5d62f24aab562770cfef2:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY1ZTk1ODlmZTEyNTQwZmI5ZWIxMGQ5YzIxMDk5NjM3OTA2M2ZmNzVjYTk2N2I3ZDdkYWZjOWY2ZTJjY2FmMDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZlMjYwMWU3NTZmZTljNjliODhlMTA0MGQ1NmRhZjAyYjc5MDdjZGE1ODlhMGQ2ZjY2N2YxZDE4NTc1MjJhZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ1NTQzMjZhNDg3NWNkY2M4MjcxOWI5NzU1OTNmNGViZTZhMDc1MjI0ODNhYTQxM2I2OGRmY2JlMGI2YWE1OTcifQ"
+        },
+        {
+          "resource": "repo://docs/superpowers/runbooks/week-12-personal-pilot.md",
+          "version": "repo-file-v1:sha256:889616cbdcc7dae5b76de27364b7e7b87493c5010f775e9dc4f7080573b423e9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-27T15:39:40.143Z"
+  }
+}

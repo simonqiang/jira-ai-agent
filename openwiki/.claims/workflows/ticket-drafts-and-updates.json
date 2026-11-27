@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:84e7c7d9919cdada5101e3df0de0395ceda09a2770259d98bccaa34fa30feec8",
+  "claims": [
+    {
+      "id": "claim_d2da48b2616f4ea8a1727fbbfd130d47",
+      "statement": "Drafts ask for missing required and team-policy fields, and generated Story proposals require confirmation before readiness.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/drafting/draft.py#L22-L52",
+          "version": "repo-lines-v1:sha256:645bf694eaf90b74b72df3c585f0f7c63dc5d58b1d0715c1cbd099caabfe90d3:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5Njk5OGQ2NTNkMTU2OWI4YzRlODNhMDM5NTQ4MmM2YzRmYWVkNTEwY2FhZmU0ZGQxMjE0ODU5YjFjNDcxMzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwZDZhYmRlMjhjM2IwMDQwNDRkOGRlZjhhODQ2Y2U0ZTBjZDIwNWEwOThkY2NmNjU0NzA4ZDJmNzgxODlmNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYTkxMmIzN2RhOGZmN2JmNGRlNDkwZjI5YTQ1YzU1NzFjZWQyMGVmZTY0YmE0ODExMTY2NzdlNzVkODg1YjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVjMjdjYWZmNTQzYTY1NzJmMzk1OTdkYzYxZmU1NmE4MzViNDBhYjM4ZmUxMTgxMzhjNmZjNGQ5MjRkY2U1ODYifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/drafting/draft.py#L55-L105",
+          "version": "repo-lines-v1:sha256:087bb99629a2e95aa95919c0749fadc3f32e0045cc41681d00a7fb8d50989370:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0NTczMTk3ODlkMTBmYmVlYTE2MzZlMGI3NWQ1OTdhMzk1MWZkZGNkZGIxOTdlZmJhNTczYThhYzM5ZDVlZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0NjNmZmRlODliODQxMjY4YjFjYzQ1M2RjYzFiZDAzOGM4ODc0YzcyYzQxZTU2ZGQwYjIwZjI0MWI4MjE1M2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY5YmVjYzQ5YzVkMGRmNmI0YTQyM2MwMWViZGFjYmJiNGE1OTFhNjZlMDQ4MjJlYTg0OGFhZjI5MGE3ZDRlMDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRmYmQwMDkzMTRiYzI3MDg0MTY3MzRhMDJhZTVmZjM5YTFlNDhhMDUwYmU5MWY0M2IyZmFhOTIwMDJjNjJiZmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4bf97a4b05494550829d5c6a0bff0509",
+      "statement": "Ticket creation freezes a payload and correlation marker, then requires a matching unexpired approval before execution.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/ticketing/approvals.py#L56-L115",
+          "version": "repo-lines-v1:sha256:271bd5c8d515fd686b1bf2ce716736fa55390586ef8f297ac68f801b2b79c62f:eyJzZWxlY3RlZExpbmVDb3VudCI6NjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjOWIwNTgwNzRhYjg0M2Y5MThkNmVhMmVhZDdkM2U5ZDYzNDU1YTE5MmM4OGRkNzJjMGI4OGRhYTZjMzc0NmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1YTllMGI2ZmJlMDZjMDc2ZmQ3Nzk4MjliZGYxZjI1MmNmZmI4ZmM5ODkwODY3ZjJkM2YzODhmYWQ3YzA1MzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhjYjY5NWNmNGNmZDc5NWZmMjIyM2NiOTZjMTQ0NGI2Nzg4MTMwOTlhZDVhNzhmZTA0OGY4YWY4OGY1ZjVkMmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_22ce5be6b878414b98b7793d18b51726",
+      "statement": "After a Jira error during creation, the service searches by correlation marker and reports outcome_unknown when it cannot identify a created issue.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/ticketing/approvals.py#L126-L163",
+          "version": "repo-lines-v1:sha256:df1ad89f08ab4d89e6e0dd416a553dfc63d317ecc973d08587fdc40ca9419b35:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIwZTE3YjY1MTk3MTU0NzdiMTRhM2RkMGM2NmQ3YjdjNzA3YzliZjRjYzMzNWQ3Zjg1MWQxNjYwODgwZTlhZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhNjU4ODNiYzQzMzQ5Nzg0NTVlMTYwNjgyMmQ1ZGZmYzRlYzEyZmViMzNiMWM3MjljMGJjZGEzMjVjMDNmZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFlYmQ5NTZhM2JiMjEzZDgzNGVkZjg3MjRjY2RkOTYyNmFmNDI4ODg3YjUyZWY2MjY1YjcwY2E4NGQ1YjZmNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlNmM0MWMzNTc5MGVlNDU1MWY4YTgwNzcwNzFmN2I4YzdhY2FiZTdmNDg0OWU4YzNhN2YwYWM2MTBhMmU2ZjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a797a70940bb4334bb5137191cdd6119",
+      "statement": "Update execution rereads reviewed fields, rejects stale changes, writes only requested fields, and verifies the result by reading the issue again.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/ticketing/updates.py#L152-L193",
+          "version": "repo-lines-v1:sha256:520574aec37189810a007cc50037accda88b97c8fe7b4679a6a334320914eba8:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJlMzAxZDlkNGM4YmVkOTJmNzkzZDc0NWY3YzZhYWM2M2MyMWFkM2M3NGRlNGRkZmIyMTI4MGYzM2I3YmViM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhN2I3Mjg4NDA1ZWQyZDVkMWM2OGU2N2ZiNGJiYzY5YzM4NDI1ZDdkZjE1YWY2NGM4MzFhN2NiZjljNjViYTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkxODM2YmJhZDNmYTcxN2Q2MjIxODc1YzUwYWY1Y2JlNDE2MGQzMTNiZjcyNzdlZDYyZTE3MGY0MWY5NGI4NTYifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/ticketing/updates.py#L209-L292",
+          "version": "repo-lines-v1:sha256:ca7e9f11cfe9a4199b57c90ed19b8511f537a5d129788f3aebb3bcae073a2a76:eyJzZWxlY3RlZExpbmVDb3VudCI6ODQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjZmQ0ZDIwZWU1ZjdkNDRlOGE0NzA0NDRiNDAyMDRlOTQ2YzNlYmU1NjRjOGEwYzdlMGNiZWJmNDQzOTc4ZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YjA0NDkxNDY5NzIyZTgzNjNhOTRlNDA0NDUzOGUwMTNhMmEyMTdlMzZiMWU1NjhiYTYwYWNiN2I0YzhmMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk5MmJlOGQzZTA1ZGNhMzk4NWRlMjkzYWVkMjJkNjI3YTk1MmY2MmVkNjJkMjUyNDM3NWY1NmU1MGVkNTI1NmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_be44d38fdbbd4d5f8d36a19b8f79f1d1",
+      "statement": "The chat confirmation path checks a conversation-bound one-use token before approving and executing an update.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/web/__init__.py#L180-L209",
+          "version": "repo-lines-v1:sha256:1ba0259acf9653ff6e528c264e7ee60741a80abfa204da386c56ee70f1721342:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhOTJmZTMyNDczNWRlYjI1OGU4MzMyODU3M2FkZjliMDU5MjJmNTk3OTllZDVmYjk5NTBmZTVhZTBhZmJlMmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkMTE0MDJlNzUwZDZjZjgyYTM5ZjA0ZTNkZjY0NjJjMzlhNTEyYzQ1ZDYwNGZiNzFjZTViZmM0OTA4OGJkYTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUyZDdkNGRhZTBlMzhlOTBiOTcxZjM3ODRkMDUzYTQyZTAyMzhlNDM2OGIyOGE3MjYyOGIyZGRhYjNjNzgzMjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFlYmNjODA2ODQ1Njg3ODI4ZTgxOWM3YjA1MTY1YzI0ZWExZjYzMmE2NzAwMTA1NWM3NjE5ZTRhNWMzNzFhNWUifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/web/__init__.py#L326-L365",
+          "version": "repo-lines-v1:sha256:81af2ad8e3393c3334ecd56e1934ee7bd7ee1cd0816412f253eaf4c567c33f29:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkMjdlMDcwZjJjMDdiOWIyZTkzNjMxZDIxYWUzODRlODEwYWU3Yjg3ODRjZGNhMjNlOGFmMjIxNjg3ZDMzMDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxZmMwNDA3NGJkMmU0NDY3NTliMTNlNTA5OGYxZmJjNjRlOGE0MmUyMDliNWQ4M2JhMmZlNDM3YjRmZGQ3MWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFkZmZjZWE4ZjE0M2U0MTU3MjllZGNlYzVjYjNhYTQyMjU0MjhmZjljZTBhMzk1NmQwN2ZjMmVkYTYyNjc3MWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_74089053640d4246bb033e9a94d68a9a",
+      "statement": "Jira updates have a residual race between the pre-write reread and PUT because this path has no atomic precondition.",
+      "evidence": [
+        {
+          "resource": "repo://src/scrum_agent/ticketing/updates.py#L1-L12",
+          "version": "repo-lines-v1:sha256:64f28e53880f671f027419f2b8c82b84a3f81ac09561f091600e4aade7dba4eb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2Yzc4NTY5ZThkMDc1MjE3YWI4Y2FhNmY0MTQxYTUyZGM4ZGM4NzlkZTgzYmFiMjlmZjUyYjQ5ZjQ2MGViMDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYyZGJkNmU2YzU0OTMxZTdmYjg2YjE4YjVlOWE1YzAxYmQ5MjYyYzM4MDJkMmYzYzFmYjkwMDU1ZDMyZjVjOWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFhYWY3NjM3Y2I2ZTdlNWRiODVkNjM0Mjc0NjAxNGRmMDQxY2NkNTU4YTkyMGIyOWViNmFjNzE5ZDdiYWY1YzIifQ"
+        },
+        {
+          "resource": "repo://src/scrum_agent/ticketing/updates.py#L250-L278",
+          "version": "repo-lines-v1:sha256:1212c407a7b1b67cc06c3d2710a0516c027e2f5734ff2b816b32a1c0796cc575:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5MDlhNTNhNjE4ZDAyOGUxZDMwMDBjMGE3YWJjZWVjYmU1ZmIzN2Y0ZTUxMWVmZTQ2NjQzZmFkNmU2Njg3MmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzNDBlNDBmYWNjMDRlMjg5OWNkYTQ2ODI0YWMzOGFmZjUxNmU2YmU0NDQwOTlmMzBjYTE5NjNjNTkwYTBiYmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjlkMTBlMjM0OTgyZjQxZTExYTZlMDdiNDE0MTY3ODE4MWVhMjBhNDU4Yzk0NjliMjQ0MTgxZjIzMjZhYTI2YjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhZGU2YmEyY2E5YTA5MmFlMWM3MjdhYjM2MjRiNDYwNjAyN2UyMmNhODEyZTFlODYzMzdjZjYwZmE4NmIxYWQifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-11-27T01:15:18.518Z"
+  }
+}
